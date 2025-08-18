@@ -1,5 +1,5 @@
-Customer Segmentation Analysis
-
+**Customer Segmentation Analysis
+**
 📊 Task 1 — Internship Project
 Dataset: Kaggle E-commerce | Tech Stack: Python (Pandas, scikit-learn, Matplotlib, Seaborn)
 
@@ -7,8 +7,8 @@ Dataset: Kaggle E-commerce | Tech Stack: Python (Pandas, scikit-learn, Matplotli
 
 The goal of this project was to segment customers based on their purchasing behavior to support personalized marketing strategies. Using RFM analysis and clustering methods, customers were grouped into meaningful categories that help businesses maximize revenue and retention.
 
-⚙️ Methodology
-
+**⚙️ Methodology
+**
 Data Cleaning & Preprocessing
 
 Removed duplicates & missing values
@@ -29,8 +29,8 @@ Compared with Hierarchical Clustering
 
 Final segmentation: 3 clusters
 
-📊 Results & Insights
-
+**📊 Results & Insights
+**
 Cluster 1 (VIPs): High-frequency, high-spend loyal customers → should receive exclusive offers.
 
 Cluster 2 (Active Regulars): Moderate frequency & spend → strong upsell opportunities.
@@ -39,8 +39,8 @@ Cluster 3 (At-Risk): Infrequent buyers with low spend → require retention camp
 
 📈 Silhouette Score: 0.64 (indicating strong clustering performance).
 
-🚀 Recommendations
-
+**🚀 Recommendations
+**
 Implement tiered loyalty programs for VIPs.
 
 Run cross-sell campaigns for active customers.
