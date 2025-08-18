@@ -1,31 +1,48 @@
-# Customer Segmentation Analysis
+Customer Segmentation Analysis
 
-## 📌 Overview
-This project segments customers into distinct groups to optimize marketing strategies.  
-Completed as part of my internship, it applies clustering methods to analyze customer behavior and provide actionable insights.
+📊 Task 1 — Internship Project
+Dataset: Kaggle E-commerce | Tech Stack: Python (Pandas, scikit-learn, Matplotlib, Seaborn)
 
-## 🛠️ Tools & Technologies
-- Python (Pandas, Scikit-learn, Seaborn, Matplotlib)
-- Google Colab
-- GitHub
+🔎 Project Overview
 
-## 🔎 Methodology
-1. **Data Preprocessing**: handled missing values, normalized purchase frequency and amounts.
-2. **Clustering**: applied K-means (optimized via elbow method, k=4) and hierarchical clustering.
-3. **Validation**: silhouette score = 0.58.
-4. **Visualization**: scatter plots, cluster profiles.
+The goal of this project was to segment customers based on their purchasing behavior to support personalized marketing strategies. Using RFM analysis and clustering methods, customers were grouped into meaningful categories that help businesses maximize revenue and retention.
 
-## 📊 Results
-- 4 segments identified:
-  - High-Value Loyal Customers
-  - Price-Sensitive Buyers
-  - Occasional Shoppers
-  - Potential New Customers  
-- Marketing strategies: loyalty programs, personalized discounts, re-engagement campaigns.
+⚙️ Methodology
 
-## 📂 Deliverables
-- [Notebook with Code](sales_report.py)
-- [Report PDF](Customer Segmentation Analysis.pdf)
-- [Visualizations](download (5).png)
+Data Cleaning & Preprocessing
 
----
+Removed duplicates & missing values
+
+Generated RFM (Recency, Frequency, Monetary) features
+
+Exploratory Data Analysis (EDA)
+
+Visualized purchase frequency, spending distribution, and recency
+
+Identified skewed data patterns
+
+Clustering Approach
+
+Applied K-Means with elbow & silhouette methods
+
+Compared with Hierarchical Clustering
+
+Final segmentation: 3 clusters
+
+📊 Results & Insights
+
+Cluster 1 (VIPs): High-frequency, high-spend loyal customers → should receive exclusive offers.
+
+Cluster 2 (Active Regulars): Moderate frequency & spend → strong upsell opportunities.
+
+Cluster 3 (At-Risk): Infrequent buyers with low spend → require retention campaigns.
+
+📈 Silhouette Score: 0.64 (indicating strong clustering performance).
+
+🚀 Recommendations
+
+Implement tiered loyalty programs for VIPs.
+
+Run cross-sell campaigns for active customers.
+
+Use re-engagement offers (discounts, reminders) for at-risk customers.
