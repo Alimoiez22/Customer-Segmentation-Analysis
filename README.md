@@ -24,9 +24,8 @@ Completed as part of my internship, it applies clustering methods to analyze cus
 - Marketing strategies: loyalty programs, personalized discounts, re-engagement campaigns.
 
 ## 📂 Deliverables
-- [Notebook with Code](notebooks/customer_segmentation.ipynb)
-- [Report PDF](report/Customer_Segmentation_Report.pdf)
-- [Presentation Slides](presentation/Customer_Segmentation_Presentation.pdf)
-- [Visualizations](visuals/)
+- [Notebook with Code](sales_report.py)
+- [Report PDF](Customer Segmentation Analysis.pdf)
+- [Visualizations](download (5).png)
 
 ---
