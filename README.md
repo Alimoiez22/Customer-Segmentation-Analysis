@@ -1,5 +1,7 @@
 # Customer Segmentation Analysis
 
+**[Project report (PDF)](report/Project_Report.pdf)** · [read it on GitHub](report/Project_Report.md)
+
 Grouping buyers by how recently, how often and how much they buy (RFM), using K-Means and hierarchical clustering on Amazon sales data.
 
 **Important limit:** the sales file has no customer ID, so the "customers" here are delivery locations. The groups describe places, not people.
